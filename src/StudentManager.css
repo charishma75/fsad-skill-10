@@ -1,0 +1,30 @@
+.container{
+  width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+input{
+  padding: 8px;
+  margin: 5px;
+}
+
+button{
+  padding: 8px 12px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+table{
+  margin: auto;
+  border-collapse: collapse;
+}
+
+th, td{
+  padding: 8px;
+  border: 1px solid black;
+}
+
+th{
+  background-color: lightgray;
+}
